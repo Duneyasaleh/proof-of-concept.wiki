@@ -1,6 +1,6 @@
 In de testfase is het belangrijk om te controleren of de aanpassingen die je hebt gemaakt naar behoren werken. Indien nodig kun je je ontwerp of code aanpassen op basis van de bevindingen uit de tests. 
 
-Voor de toegankelijkheid van de website heb ik gebruikgemaakt van Divtools om te testen. Over het algemeen verliep dit goed, maar ik merkte op dat ik de titels voor SVG-elementen miste. Na de test heb ik deze titels aan mijn code toegevoegd, waardoor de toegankelijkheidsscore steeg naar 95%. Dit vond ik een acceptabel resultaat.
+Voor de toegankelijkheid van de website heb ik gebruikgemaakt van Divtools om te testen. Over het algemeen verliep dit goed, maar ik merkte op dat ik de titels voor SVG-elementen miste. Na de test heb ik deze titels aan mijn code toegevoegd, waardoor de toegankelijkheidsscore steeg naar 94%. Dit vond ik een acceptabel resultaat.
 
 toegankelijkheid :
  
