@@ -16,14 +16,6 @@ bedrijf hechten we veel waarde aan een op􀆟male gebruikerservaring en privacy,
 vermijden.
 
 
-
-
-
-verstuurde debriefing + antwoord 
-![image](https://github.com/Duneyasaleh/proof-of-concept/assets/54691201/30a6e48a-1d39-4f0f-a77f-ea7202522e9c)
-
-
-
 ### Doelstellingen:
 Onderzoeken of het omze􀆩en van onze huidige React-applica􀆟e naar een webapplica􀆟e geschikt is voor
 De Correspondent.
@@ -62,3 +54,8 @@ leveren op 22 juni. Samen kunnen we de transi􀆟e naar de webapplica􀆟e voor 
 succes maken.
 Met vriendelijke groet,
 Duneya Saleh
+
+
+verstuurde debriefing + antwoord 
+![image](https://github.com/Duneyasaleh/proof-of-concept/assets/54691201/30a6e48a-1d39-4f0f-a77f-ea7202522e9c)
+
